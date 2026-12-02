@@ -20,7 +20,7 @@ Once I start something, I faithfully finish what I started. Even if there is a m
 
 ### 🌱 Stats
 
-<!-- Statistics are generated daily in stefanobang123 using UTC+9 (KST). -->
+<!-- Statistics are generated twice daily (09:00 and 22:00 KST) in stefanobang123 using UTC+9. -->
 
 [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
