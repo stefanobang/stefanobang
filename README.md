@@ -73,9 +73,9 @@ I enjoy building personal projects and exploring emerging technologies, particul
 
 <!-- Statistics are generated twice daily (09:00 and 22:00 KST) in stefanobang123 using UTC+9. Custom cards reuse upstream Nord Bright layouts; language statistics are public-only and exclude notebooks. Private repository count is aggregate-only. -->
 
-[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/1-languages-by-code.svg?v=nord-native-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/2-repository-overview.svg?v=nord-native-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/4-monthly-commit-activity.svg?v=nord-native-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/0-profile-details.svg?v=load3-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/1-languages-by-code.svg?v=load3-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/2-repository-overview.svg?v=load3-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/3-stats.svg?v=load3-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/master/profile-summary-card-output/nord_bright/4-monthly-commit-activity.svg?v=load3-20261202)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 ### 📡 Find Me On
 
