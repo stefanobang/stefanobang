@@ -1,0 +1,53 @@
+name: Sync profile card image URLs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/sync-profile-cards.yml'
+      - '.github/scripts/sync_profile_cards.py'
+  schedule:
+    - cron: '17 * * * *'
+    - cron: '47 0,13 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-profile-card-links
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check latest generated SVG revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/sync_profile_cards.py
+      - name: Publish changed image links only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add README.md
+          if git diff --cached --quiet; then
+            echo 'Card links already current.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile card image URLs'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1
