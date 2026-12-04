@@ -8,7 +8,8 @@ on:
       - '.github/scripts/sync_profile_cards.py'
   schedule:
     - cron: '17 * * * *'
-    - cron: '47 0,13 * * *'
+    - cron: '47 0,13 * * *' # After primary generation windows
+    - cron: '57 1,14 * * *' # After recovery windows (10:57 / 23:57 KST)
 
 permissions:
   contents: write

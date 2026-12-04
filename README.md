@@ -71,7 +71,7 @@ I enjoy building personal projects and exploring emerging technologies, particul
 
 ### 📊 GitHub Stats
 
-<!-- Statistics are generated twice daily (09:07 and 22:07 KST) in stefanobang123 using UTC+9. Custom cards reuse upstream Nord Bright layouts; language statistics are public-only and exclude notebooks. Private repository count is aggregate-only. Stats and monthly activity use matched Git author history, with a dated private aggregate snapshot when live access is unavailable. -->
+<!-- Statistics target twice-daily generation (09:07 and 22:07 KST) in stefanobang123 using UTC+9, with recovery checks at 10:37 and 23:37 KST. Scheduled generation is skipped if the current window is already fresh. Custom cards reuse upstream Nord Bright layouts; language statistics are public-only and exclude notebooks. Private repository count is aggregate-only. Stats and monthly activity use matched Git author history, with a dated private aggregate snapshot when live access is unavailable. -->
 
 [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/79a4c31ab9e283836c4b272fc8a153d1d6315c6d/profile-summary-card-output/nord_bright/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/79a4c31ab9e283836c4b272fc8a153d1d6315c6d/profile-summary-card-output/nord_bright/1-languages-by-code.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/stefanobang/stefanobang123/79a4c31ab9e283836c4b272fc8a153d1d6315c6d/profile-summary-card-output/nord_bright/2-repository-overview.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
